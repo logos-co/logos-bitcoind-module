@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Private broadcast with bitcoind_module's own flags (tests/print_argv): Core 31.3 in-process
+"""Private broadcast with bitcoind_module's own flags (tests/print_argv): Core 32.2 in-process
 through libbitcoind_c, under Core's test framework as p2p_private_broadcast.py does. A SOCKS5 proxy
 sends the first private broadcast connection to a second regtest node and every other connection to
 a recording peer. README, "Private broadcast".
@@ -218,7 +218,7 @@ def main():
         wait_until(f"the log line for {addr}:{port}", look, 15)
         return found[-1]
 
-    def destinations(addr, port):
+    def destinations(addr, port, *_):
         kind = conn_type(addr, port)
         with lock:
             if kind == "private-broadcast" and not state["pb_to_receiver"]:

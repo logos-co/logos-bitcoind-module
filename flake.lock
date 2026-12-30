@@ -86,11 +86,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795728328,
-        "narHash": "sha256-miryTKmXxdJ9jPNSfE+mk8c997uLtQvHIu1DETsuO7Q=",
+        "lastModified": 1798660552,
+        "narHash": "sha256-BKu85y9bOURLXh2/N7TXFXZNTEzzGddmIjFFFD4LgrA=",
         "owner": "logos-co",
         "repo": "logos-bitcoin-core-nix",
-        "rev": "bcd7a5f353193048bdf375b01d05bad570b2b7c5",
+        "rev": "a78d3da5f6806688ee71b4aba78af479c16d19b8",
         "type": "github"
       },
       "original": {
